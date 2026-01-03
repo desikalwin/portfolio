@@ -1,0 +1,53 @@
+:root{
+	--primary:#0d6efd;
+	--dark:#0b1220;
+	--muted:#6c757d;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; color:#222; background:linear-gradient(180deg,#fafafa 0%, #f4f7fb 100%);} 
+.bg-gradient{background:linear-gradient(90deg, rgba(13,110,253,0.06), rgba(0,0,0,0.02));}
+
+/* HERO */
+#hero{padding-top:3rem;padding-bottom:3rem}
+.developer-photo{width:220px;height:220px;object-fit:cover;border:8px solid rgba(255,255,255,0.9)}
+.photo-wrapper{display:inline-block;border-radius:50%;padding:0.25rem;background:linear-gradient(135deg,#fff,#eef3ff);}
+.float-animate{animation:float 6s ease-in-out infinite}
+@keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-10px)}100%{transform:translateY(0)}}
+
+.display-5{font-weight:700}
+.tech-list{font-weight:600}
+.objective{max-width:720px}
+
+/* SKILLS */
+.skill{margin-bottom:1rem;background:#fff;padding:0.6rem;border-radius:8px;box-shadow:0 1px 4px rgba(20,30,50,0.04)}
+.skill-value{float:right;color:var(--muted);font-weight:600}
+.skill-bar{background:#e9ecef;height:10px;border-radius:8px;margin-top:8px;overflow:hidden}
+.skill-bar > div{height:100%;background:linear-gradient(90deg,var(--primary),#6610f2);transition:width 1s ease}
+
+/* CARDS */
+.project-card img{height:180px;object-fit:cover}
+.project-card:hover{transform:translateY(-6px);transition:transform .25s ease;box-shadow:0 12px 30px rgba(13,110,253,0.08)}
+
+.cert-card{background:linear-gradient(180deg,#fff,#fbfdff)}
+
+/* FOOTER */
+footer a{color:inherit}
+
+/* Reveal animations */
+.reveal{opacity:1;transform:none}
+section, header, .card, .photo-wrapper{opacity:0;transform:translateY(14px);transition:all .6s cubic-bezier(.2,.9,.3,1)}
+
+/* Small utilities */
+.text-info{color:#66b0ff}
+
+/* Responsive tweaks */
+@media (max-width:767px){
+	.developer-photo{width:160px;height:160px}
+	.tech-list{font-size:.95rem}
+}
+
+/* mark highlight */
+mark{background:var(--primary);color:#fff;padding:0 .15rem;border-radius:2px}
+
+/* accessibility focus */
+.navbar .form-control:focus{box-shadow:0 0 0 3px rgba(13,110,253,0.12)}
